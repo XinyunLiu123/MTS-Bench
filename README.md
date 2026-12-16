@@ -1,8 +1,7 @@
-<h1 align="center">MTS-Bench: Mind the Space</h1>
-<p align="center"><strong>Benchmarking Spatial State Evolution in Video World Models</strong></p>
+<h1 align="center">Mind the Space: Benchmarking Spatial State Evolution in Video World Models</h1>
 
 <p align="center">
-  <a href="https://xinyunliu123.github.io/">Xinyun Liu</a><sup>1</sup> · Mingyang Wu<sup>2</sup> · Yi Nian<sup>3</sup> · Siyuan Yang<sup>2</sup> · Fangzhou Lin<sup>2,4,5</sup> · Zhengzhong Tu<sup>2,*</sup>
+  Xinyun Liu</a><sup>1</sup> · Mingyang Wu<sup>2</sup> · Yi Nian<sup>3</sup> · Siyuan Yang<sup>2</sup> · Fangzhou Lin<sup>2,4,5</sup> · Zhengzhong Tu<sup>2,*</sup>
 </p>
 <p align="center">
   <sup>1</sup>Sichuan University &nbsp; <sup>2</sup>Texas A&amp;M University &nbsp; <sup>3</sup>University of Southern California<br>
