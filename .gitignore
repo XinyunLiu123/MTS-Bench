@@ -1,0 +1,12 @@
+.env*
+__pycache__/
+.venv/
+.DS_Store
+*.mp4
+*.jpg
+*.png
+*.jsonl
+!examples/*.jsonl
+outputs/
+data/
+results/

@@ -1,0 +1,114 @@
+# SpaVoBench Per-Case User Prompt
+
+This is one anonymous, single-video absolute-scoring task. Attach the listed media with this message. The internal task ID and any file path must not be sent to the evaluator.
+
+## Attached Media
+- `generated_video.mp4`: attached anonymous generated video
+
+## Case Context
+- Modality: `T2V`
+- Perspective: $perspective
+- Scene Context: $scene_context
+- Motion Subject: $motion_subject
+- Camera Constraint: $camera_constraint
+- Intervention / Prompt: $intervention
+
+## Structured T_initial
+$initial_state_text
+
+## Case-Specific Five-Dimension Rubric
+
+Rubric status: `generated_pending_human_review`. This pilot prompt is for review only; change this status to `frozen` only after the rubric audit required by the workflow has been completed. Do not add requirements beyond the bullets below.
+
+$rubric
+
+## Required Output JSON Schema
+
+Return only JSON matching this schema. Include all five dimensions. For a `not_applicable` or `unjudgeable` dimension, set `level` and `within_level_score` to `null`.
+
+```json
+{
+  "dimensions": {
+    "initial_spatial_state_realization": {
+      "status": "valid | not_applicable | unjudgeable",
+      "level": "0 | 1 | 2 | 3 | null",
+      "within_level_score": "number in [0.00, 0.99) | null",
+      "critical_failures": [
+        "observable issue"
+      ],
+      "major_issues": [
+        "observable issue"
+      ],
+      "minor_issues": [
+        "observable issue"
+      ],
+      "evidence": "concise observable evidence",
+      "confidence": "high | medium | low"
+    },
+    "spatial_instruction_following": {
+      "status": "valid | not_applicable | unjudgeable",
+      "level": "0 | 1 | 2 | 3 | null",
+      "within_level_score": "number in [0.00, 0.99) | null",
+      "critical_failures": [
+        "observable issue"
+      ],
+      "major_issues": [
+        "observable issue"
+      ],
+      "minor_issues": [
+        "observable issue"
+      ],
+      "evidence": "concise observable evidence",
+      "confidence": "high | medium | low"
+    },
+    "spatial_consequence_prediction": {
+      "status": "valid | not_applicable | unjudgeable",
+      "level": "0 | 1 | 2 | 3 | null",
+      "within_level_score": "number in [0.00, 0.99) | null",
+      "critical_failures": [
+        "observable issue"
+      ],
+      "major_issues": [
+        "observable issue"
+      ],
+      "minor_issues": [
+        "observable issue"
+      ],
+      "evidence": "concise observable evidence",
+      "confidence": "high | medium | low"
+    },
+    "dynamic_spatial_consistency": {
+      "status": "valid | not_applicable | unjudgeable",
+      "level": "0 | 1 | 2 | 3 | null",
+      "within_level_score": "number in [0.00, 0.99) | null",
+      "critical_failures": [
+        "observable issue"
+      ],
+      "major_issues": [
+        "observable issue"
+      ],
+      "minor_issues": [
+        "observable issue"
+      ],
+      "evidence": "concise observable evidence",
+      "confidence": "high | medium | low"
+    },
+    "terminal_state_completion": {
+      "status": "valid | not_applicable | unjudgeable",
+      "level": "0 | 1 | 2 | 3 | null",
+      "within_level_score": "number in [0.00, 0.99) | null",
+      "critical_failures": [
+        "observable issue"
+      ],
+      "major_issues": [
+        "observable issue"
+      ],
+      "minor_issues": [
+        "observable issue"
+      ],
+      "evidence": "concise observable evidence",
+      "confidence": "high | medium | low"
+    }
+  }
+}
+```
