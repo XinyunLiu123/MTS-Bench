@@ -1,11 +1,11 @@
 <h1 align="center">Mind the Space: Benchmarking Spatial State Evolution in Video World Models</h1>
 
 <p align="center">
-  Xinyun Liu<sup>1</sup> · Mingyang Wu<sup>2</sup> · Yi Nian<sup>3</sup> · Siyuan Yang<sup>2</sup> · Fangzhou Lin<sup>2,4,5</sup> · Zhengzhong Tu<sup>2,*</sup>
+  Xinyun Liu<sup>1</sup> · Mingyang Wu<sup>1</sup> · Yi Nian<sup>2</sup> · Siyuan Yang<sup>1</sup> · Fangzhou Lin<sup>1,3,4</sup> · Zhengzhong Tu<sup>1,*</sup>
 </p>
 <p align="center">
-  <sup>1</sup>Sichuan University &nbsp; <sup>2</sup>Texas A&amp;M University &nbsp; <sup>3</sup>University of Southern California<br>
-  <sup>4</sup>Worcester Polytechnic Institute &nbsp; <sup>5</sup>Tohoku University &nbsp; <sup>*</sup>Corresponding author
+  <sup>1</sup>Texas A&amp;M University &nbsp; <sup>2</sup>University of Southern California<br>
+  <sup>3</sup>Worcester Polytechnic Institute &nbsp; <sup>4</sup>Tohoku University &nbsp; <sup>*</sup>Corresponding author
 </p>
 
 <p align="center">
