@@ -1,7 +1,7 @@
 <h1 align="center">Mind the Space: Benchmarking Spatial State Evolution in Video World Models</h1>
 
 <p align="center">
-  Xinyun Liu</a><sup>1</sup> · Mingyang Wu<sup>2</sup> · Yi Nian<sup>3</sup> · Siyuan Yang<sup>2</sup> · Fangzhou Lin<sup>2,4,5</sup> · Zhengzhong Tu<sup>2,*</sup>
+  Xinyun Liu<sup>1</sup> · Mingyang Wu<sup>2</sup> · Yi Nian<sup>3</sup> · Siyuan Yang<sup>2</sup> · Fangzhou Lin<sup>2,4,5</sup> · Zhengzhong Tu<sup>2,*</sup>
 </p>
 <p align="center">
   <sup>1</sup>Sichuan University &nbsp; <sup>2</sup>Texas A&amp;M University &nbsp; <sup>3</sup>University of Southern California<br>
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://openreview.net/forum?id=Kff8gFq3Ea"><strong>📄 Paper</strong></a> &nbsp;·&nbsp;
-  <a href="#overview"><strong>🌏 Project Overview</strong></a> &nbsp;·&nbsp;
+  <a href="https://xinyunliu123.github.io/MTS-Bench/"><strong>🌏 Project Page</strong></a> &nbsp;·&nbsp;
   <a href="#dataset"><strong>📂 Dataset</strong></a> &nbsp;·&nbsp;
   <a href="#leaderboard"><strong>📊 Leaderboard</strong></a> &nbsp;·&nbsp;
   <a href="#quick-start"><strong>🚀 Quick Start</strong></a>
@@ -100,7 +100,7 @@ videos/i2v/spavobench-0000-01.mp4
 videos/t2v/spavobench-0000-01.mp4
 ```
 
-The earlier [SpaVoBench image and instruction collection](https://huggingface.co/datasets/Xinyun-Liu/SpaVoBench) uses the name retained in the frozen prompts. Full evaluation requires matching case rubrics in the format above. This repository includes one example per modality and no media files for inference.
+The [MTS-Bench dataset](https://huggingface.co/datasets/Xinyun-Liu/MTS-Bench) includes the initial images, paired prompts and case-specific rubrics for the 150-case evaluation. Explore [video comparisons](https://xinyunliu123.github.io/MTS-Bench/#examples) on the project page. The code examples include one case per modality. Supply your own generated videos for evaluation.
 
 <a id="quick-start"></a>
 
