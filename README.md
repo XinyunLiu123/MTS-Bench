@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://openreview.net/forum?id=Kff8gFq3Ea"><strong>📄 Paper</strong></a> &nbsp;·&nbsp;
-  <a href="https://xinyunliu123.github.io/MTS-Bench/"><strong>🌏 Project Page</strong></a> &nbsp;·&nbsp;
+  <a href="https://mts-bench.github.io/"><strong>🌏 Project Page</strong></a> &nbsp;·&nbsp;
   <a href="#dataset"><strong>📂 Dataset</strong></a> &nbsp;·&nbsp;
   <a href="#leaderboard"><strong>📊 Leaderboard</strong></a> &nbsp;·&nbsp;
   <a href="#quick-start"><strong>🚀 Quick Start</strong></a>
@@ -100,7 +100,7 @@ videos/i2v/spavobench-0000-01.mp4
 videos/t2v/spavobench-0000-01.mp4
 ```
 
-The [MTS-Bench dataset](https://huggingface.co/datasets/Xinyun-Liu/MTS-Bench) includes the initial images, paired prompts and case-specific rubrics for the 150-case evaluation. Explore [video comparisons](https://xinyunliu123.github.io/MTS-Bench/#examples) on the project page. The code examples include one case per modality. Supply your own generated videos for evaluation.
+The [MTS-Bench dataset](https://huggingface.co/datasets/Xinyun-Liu/MTS-Bench) includes the initial images, paired prompts and case-specific rubrics for the 150-case evaluation. Explore [video comparisons](https://mts-bench.github.io/#examples) on the project page. The code examples include one case per modality. Supply your own generated videos for evaluation.
 
 <a id="quick-start"></a>
 
