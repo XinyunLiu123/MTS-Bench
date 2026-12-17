@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTS-Bench · Mind the Space</title>
+<meta name="description" content="Benchmarking spatial state evolution in video world models. Explore 337 paired tasks, compare generated videos and examine five dimensions of spatial behavior.">
+<link rel="canonical" href="https://xinyunliu123.github.io/MTS-Bench/">
+<link rel="icon" href="mark.svg"><link rel="preload" as="font" type="font/woff2" href="fonts/Inter.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/Instrument.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#overview">Skip to content</a>
+<header id="bar">
+ <div class="nav">
+  <a class="brand" href="#home"><img src="mark.svg" width="34" height="36" alt="">MTS-Bench</a>
+  <nav id="links"><a href="#overview">Overview</a><a href="#benchmark">Benchmark</a><a href="#evaluation">Evaluation</a><a href="#results">Results</a><a href="#examples">Examples</a><a href="#analysis">Analysis</a></nav>
+  <a href="#citation" class="cite-link"><span data-icon="quote"></span>Cite</a>
+  <button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false" data-icon="menu"></button>
+ </div>
+ <div id="progress"></div>
+</header>
+<main>
+ <section id="home" class="hero">
+  <div id="wall" aria-hidden="true"></div><div class="shade"></div>
+  <div class="heroContent">
+   <h1>Mind the <em>Space</em></h1>
+   <p class="subtitle">Benchmarking Spatial State Evolution in Video World Models</p>
+   <div class="authors">
+    <span>Xinyun Liu<sup>1</sup></span>
+    <span>Mingyang Wu<sup>2</sup></span><span>Yi Nian<sup>3</sup></span><span>Siyuan Yang<sup>2</sup></span><span>Fangzhou Lin<sup>2,4,5</sup></span><span>Zhengzhong Tu<sup>2,*</sup></span>
+   </div>
+   <div class="institutes"><span><sup>1</sup>Sichuan University</span><span><sup>2</sup>Texas A&amp;M University</span><span><sup>3</sup>University of Southern California</span><span><sup>4</sup>Worcester Polytechnic Institute</span><span><sup>5</sup>Tohoku University</span></div>
+   <div class="resources">
+    <a class="primary" href="https://openreview.net/forum?id=Kff8gFq3Ea" target="_blank" rel="noopener"><span data-icon="paper"></span>Paper</a>
+    <a href="https://github.com/XinyunLiu123/MTS-Bench" target="_blank" rel="noopener"><span data-icon="github"></span>Code</a>
+    <a href="https://huggingface.co/datasets/Xinyun-Liu/MTS-Bench" target="_blank" rel="noopener"><span class="hf" aria-hidden="true">🤗</span>Hugging Face</a>
+   </div>
+   <div id="trailer" hidden></div>
+  </div>
+  <a class="down" href="#stats" aria-label="Explore MTS-Bench" data-icon="down"></a>
+ </section>
+ <div id="stats"><div class="wrap stats"><div><b>337</b>Paired cases</div><div><b>9</b>Scene categories</div><div><b>3</b>Motion tracks</div><div><b>6</b>Spatial abilities</div><div><b>5</b>Scoring dimensions</div></div></div>
+ <section id="overview" class="block wrap">
+  <div class="intro"><p class="eyebrow">The question</p>
+   <h2>The action happens.<br> Does the world <em>change accordingly?</em></h2>
+   <p>Both videos show a container moving down. Watch the ball as the container approaches the table. Does it disappear under the rim?</p>
+  </div>
+  <div class="brief" id="firstPrompt"></div>
+  <div id="duo" class="videos two"></div>
+  <div id="duoPlayer"></div>
+  <p class="finding">Both videos earn <strong>100 for instruction following</strong>. Only Gemini Omni Flash finishes with the container resting on the table and the ball covered.</p>
+ </section>
+ <section id="benchmark" class="block tinted"><div class="wrap">
+  <div class="intro"><p class="eyebrow">The benchmark</p><h2>One intervention.<br> Two <em>starting points.</em></h2>
+   <p>Each case starts with an image or a written description of the scene. The generator receives the same intervention in both settings.</p></div>
+  <div id="paired" class="two"></div>
+  <div class="instruction" id="drive"></div>
+  <div class="sectionHead"><h3>Three motion tracks</h3><p>What moves relative to what?</p></div><div class="three" id="tracks"></div>
+  <div class="sectionHead" id="explore"><h3>Explore the dataset</h3><span id="count" role="status"></span></div>
+  <div class="filters" id="filters"></div><div class="gallery" id="gallery"></div>
+  <div class="pager"><button class="outline" id="prev" aria-label="Previous page" data-icon="prev"></button><span id="page"></span><button class="outline" id="next" aria-label="Next page" data-icon="next"></button></div>
+ </div></section>
+ <section id="evaluation" class="wrap block">
+  <div class="intro"><p class="eyebrow">Evaluation</p><h2>Five dimensions of<br> <em>spatial evolution.</em></h2><p>Select a dimension to inspect the exact scoring requirements for the container task.</p></div>
+  <div id="evalDemo"></div>
+  <div class="sectionHead"><h3>How a video gets its score</h3></div>
+  <div id="pipeline">
+   <div><span data-icon="film"></span><h4>Sample the video</h4><p>24 frames span the clip. The scorer also receives the initial image or scene text.</p></div>
+   <div><span data-icon="rubric"></span><h4>Apply the rubric</h4><p>GPT-5.6 Sol judges each dimension without seeing the generator’s name.</p></div>
+   <div><span data-icon="scale"></span><h4>Calibrate selectively</h4><p>Frozen mappings adjust SCP and DSC. The other dimensions keep their original grades.</p></div>
+   <div><span data-icon="chart"></span><h4>Compare generators</h4><p>Each dimension uses shared valid cases. Overall averages the five scores on a 0–100 scale.</p></div>
+  </div>
+ </section>
+ <section class="block tinted" id="results"><div class="wrap">
+  <div class="intro"><p class="eyebrow">Main results</p><h2>Following instructions is easier<br> than predicting <em>consequences.</em></h2><p>For the top-ranked generator, the gap between IF and SCP reaches 24 points in image-to-video and 15 points in text-to-video. Compare the rest below.</p></div>
+  <div class="panel gap"><div class="row"><h3>Instruction–consequence gap</h3><div id="gapSelect"></div></div><div id="gaps" class="two"></div></div>
+  <div class="sectionHead"><h3>Leaderboard</h3><div id="rankMode"></div></div>
+  <div class="row sub"><p id="support"></p><label class="check"><input type="checkbox" id="ci"> Show 95% CI</label></div>
+  <div class="tableWrap" tabindex="0" role="region" aria-label="Generator rankings"><table id="board"></table></div>
+  <p class="note">Select a column to sort and a generator to inspect its profile. Bold indicates the best score per dimension. Intervals use 10,000 source-group bootstrap samples.</p>
+ </div></section>
+ <section class="block dark" id="examples"><div class="wrap">
+  <div class="intro"><p class="eyebrow">Qualitative examples</p><h2>Same instruction.<br> Different <em>spatial outcomes.</em></h2><p>Choose a task and three generators. Replay the clips together or scrub through the same relative time in each video.</p></div>
+  <div id="caseTabs" class="tabs"></div><div class="row exampleTop"><h3 id="caseTitle"></h3><div id="exampleMode"></div></div>
+  <div class="brief" id="examplePrompt"></div><div id="trio" class="videos three"></div><div id="trioPlayer"></div>
+  <p class="note">Final dimension scores range from 0 to 100. N/A marks an undefined endpoint. A dash marks a failed evaluation. Video lengths may differ.</p>
+ </div></section>
+ <section id="analysis" class="block wrap">
+  <div class="intro"><p class="eyebrow">Fine-grained analysis</p><h2>Similar totals can hide<br> <em>different failures.</em></h2>
+   <p>Kling 3.0 Standard and Wan 2.6 finish just 0.71 points apart in I2V. Their terminal state scores differ by 13.14 points.</p></div>
+  <div class="row chartbar"><div id="chartTabs" class="tabs"></div><div id="chartMode"></div></div>
+  <div class="panel" id="chart"></div>
+ </section>
+ <section class="block tinted" id="reliability"><div class="wrap">
+  <div class="intro"><p class="eyebrow">Evaluator reliability</p><h2>How close are the scores<br> to <em>human ratings?</em></h2><p>We froze the mappings fitted on 40 cases and tested them on 110 unseen cases per modality. The four calibrated dimensions all show lower mean absolute error.</p></div>
+  <div class="auditStats"><div><b>1,420</b>Human-rated videos</div><div><b>40</b>Calibration cases</div><div><b>110</b>Held-out cases</div></div>
+  <div class="panel"><div class="row"><h3>Held-out error</h3><div class="legend"><span>Raw</span><span>Calibrated</span></div></div><div id="errors"></div><p class="note">Case-balanced MAE on the 0–3 rating scale. Lower is better.</p></div>
+  <p class="finding">Calibration improves numerical agreement. A monotone mapping cannot reverse an incorrect ordering of two videos or correct a mistaken interpretation of a scene.</p>
+ </div></section>
+ <section class="block wrap" id="citation">
+  <div class="row"><h2>Cite <em>MTS-Bench</em></h2><button class="outline" id="copy"><span data-icon="copy"></span>Copy BibTeX</button></div>
+  <pre id="bib">@misc{liu2026mindthespace,
+  title  = {Mind the Space: Benchmarking Spatial State Evolution in Video World Models},
+  author = {Liu, Xinyun and Wu, Mingyang and Nian, Yi and Yang, Siyuan and Lin, Fangzhou and Tu, Zhengzhong},
+  year   = {2026},
+  note   = {Preprint}
+}</pre>
+  <footer><a class="brand" href="#home"><img src="mark.svg" width="30" alt="">MTS-Bench</a><div id="footLinks"></div><a href="mailto:tzz@tamu.edu">* Corresponding author</a></footer>
+ </section>
+</main>
+<dialog id="modal"><button class="close" data-icon="close" aria-label="Close"></button><div id="detail"></div></dialog>
+</body></html>
