@@ -6,8 +6,8 @@
 <meta name="description" content="Benchmarking spatial state evolution in video world models. Explore 337 paired tasks, compare generated videos and examine five dimensions of spatial behavior.">
 <link rel="canonical" href="https://xinyunliu123.github.io/MTS-Bench/">
 <link rel="icon" href="mark.svg"><link rel="preload" as="font" type="font/woff2" href="fonts/Inter.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/Instrument.woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script defer src="data.js"></script><script defer src="app.js"></script>
+<link rel="stylesheet" href="style.css?v=trailer1">
+<script defer src="data.js"></script><script defer src="app.js?v=trailer1"></script>
 </head>
 <body>
 <a class="skip" href="#overview">Skip to content</a>
@@ -36,7 +36,15 @@
     <a href="https://github.com/XinyunLiu123/MTS-Bench" target="_blank" rel="noopener"><span data-icon="github"></span>Code</a>
     <a href="https://huggingface.co/datasets/Xinyun-Liu/MTS-Bench" target="_blank" rel="noopener"><span class="hf" aria-hidden="true">🤗</span>Hugging Face</a>
    </div>
-   <div id="trailer" hidden></div>
+   <div id="trailer">
+    <video controls playsinline preload="none" poster="posters/overview.webp" width="1920" height="1080" aria-label="MTS-Bench project overview with English narration and captions" src="media/MTS-Bench.mp4">
+     <a href="media/MTS-Bench.mp4">Watch the MTS-Bench overview (1:22)</a>
+    </video>
+    <button type="button" hidden aria-label="Play MTS-Bench overview, 1 minute 22 seconds">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.8a1 1 0 0 1 1.53-.85l10 6.2a1 1 0 0 1 0 1.7l-10 6.2A1 1 0 0 1 8 18.2Z" fill="currentColor"/></svg>
+     <span>Watch overview</span><time datetime="PT1M22S">1:22</time>
+    </button>
+   </div>
   </div>
   <a class="down" href="#stats" aria-label="Explore MTS-Bench" data-icon="down"></a>
  </section>

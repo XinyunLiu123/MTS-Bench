@@ -18,6 +18,20 @@ const dims=m=>[m==='i2v'?'Initial Spatial State Preservation':'Initial Spatial S
 const first='gemini-omni-flash',second='kling-v3-standard',third='minimax-h3',reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
 const wall=[[116,35,193,70,10,165,47,144],[21,43,108,197,23,143,205,65],[42,177,132,173,67,104,30,41],[170,36,59,128,124,141,91,139],[10,16,136,51,99,71,113,35],[48,4,68,54,43,167,119,178],[23,108,196,166,45,215,130,65]]
 $('#wall').innerHTML=wall.map(row=>'<div class="strip">'+row.map(i=>'<img alt="" src="'+img(cases[i].id)+'">').join('')+'</div>').join('')
+const trailer=$('#trailer video'),cover=$('#trailer button')
+trailer.controls=false
+cover.hidden=false
+function showControls(){
+ cover.hidden=true
+ trailer.controls=true
+}
+cover.onclick=()=>{
+ showControls()
+ trailer.focus({preventScroll:true})
+ if(trailer.getBoundingClientRect().bottom>innerHeight)trailer.scrollIntoView({block:"center",behavior:reduced?"instant":"smooth"})
+ trailer.play().catch(()=>{ /* The native player remains available for retry. */ })
+}
+trailer.addEventListener('play',showControls,{once:true})
 const nav=$('.nav'),links=all('nav a')
 function menu(on){nav.classList.toggle('open',on);$('#menu').setAttribute('aria-expanded',on);$('#menu').innerHTML=icon(on?'close':'menu')}
 $('#menu').onclick=()=>menu(!nav.classList.contains('open'))
