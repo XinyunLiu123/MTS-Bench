@@ -38,3 +38,8 @@ h1{letter-spacing:-.061em}h1 em{margin-left:.025em}h2{letter-spacing:-.048em}.in
 @media(min-width:621px) and (max-width:1000px){.authors{max-width:455px;gap:8px 18px;font-size:clamp(15px,2.05vw,17px)}.institutes{max-width:550px}}
 @media(max-width:850px){.shade{background:radial-gradient(ellipse 75% 63%,#080b20ef 8%,#080b20b0 60%,#080b2040),linear-gradient(#070a2180,transparent 50%,#070a2190)}}
 @media(max-width:620px){.player{position:static}.institutes{max-width:390px}}
+.hero .venue{display:flex;align-items:center;justify-content:center;gap:.35em;margin:18px auto 0;color:#ebe7ff;font-size:clamp(17px,1.42vw,23px);font-weight:500;line-height:1.35;letter-spacing:-.015em}
+.venue strong{font-weight:720;color:#cdbfff}
+.venue::before,.venue::after{content:"";width:clamp(28px,4vw,66px);height:1px;margin:0 .42em;background:linear-gradient(90deg,transparent,#cdbfffbd)}
+.venue::after{transform:rotate(180deg)}
+.venue+.authors{margin-top:20px}
