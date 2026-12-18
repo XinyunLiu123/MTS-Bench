@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://openreview.net/forum?id=Kff8gFq3Ea"><strong>📄 Paper</strong></a> &nbsp;·&nbsp;
   <a href="https://mts-bench.github.io/"><strong>🌏 Project Page</strong></a> &nbsp;·&nbsp;
   <a href="#dataset"><strong>📂 Dataset</strong></a> &nbsp;·&nbsp;
   <a href="#leaderboard"><strong>📊 Leaderboard</strong></a> &nbsp;·&nbsp;
@@ -18,6 +17,7 @@
 
 ## 🔥 News
 
+- **December 2026** · MTS-Bench was accepted at **ICLR 2027**.
 - **December 2026** · This repository now includes the evaluation prompts, frozen calibration mappings, and scripts for scoring and comparing generators.
 
 <a id="overview"></a>
@@ -183,11 +183,11 @@ A code license has not yet been selected.
 ## 📝 Citation
 
 ```bibtex
-@misc{liu2026mindthespace,
+@inproceedings{liu2027mindthespace,
   title  = {Mind the Space: Benchmarking Spatial State Evolution in Video World Models},
   author = {Liu, Xinyun and Wu, Mingyang and Nian, Yi and Yang, Siyuan and Lin, Fangzhou and Tu, Zhengzhong},
-  year   = {2026},
-  note   = {Preprint}
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year   = {2027}
 }
 ```
 
